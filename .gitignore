@@ -1,0 +1,12 @@
+﻿# === Large files (skip from repo, upload to Release) ===
+随身wifi助手5.1.7z
+随身wifi准备工具.zip
+AAA/
+
+# === Firmware images (too large for GitHub) ===
+bacjpcuk/
+quabk/
+
+# === OS ===
+.DS_Store
+Thumbs.db
